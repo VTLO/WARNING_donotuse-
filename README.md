@@ -1,4 +1,13 @@
-android.permission.ACCESS_ALL_DOWNLOADS
+⚠️Avertissement : Le contenu de ce dépôt est uniquement destiné à des fins éducatives et informatives ; les auteurs déclinent toute responsabilité en cas de mauvaise utilisation. Assurez-vous d'avoir l'autorisation appropriée avant utilisation, agissez de manière responsable à vos propres risques et respectez toutes les directives légales et éthiques.
+
+
+
+
+
+
+#### IF NOT PERMITTED - ILL RUNALLTHISIMMEDONYOUBEFOREULEACE ###
+
+ 🚀android.permission.ACCESS_ALL_DOWNLOADS
 android.permission.ACCESS_BLUETOOTH_SHARE
 android.permission.ACCESS_CACHE_FILESYSTEM
 android.permission.ACCESS_CHECKIN_PROPERTIES
